@@ -1,0 +1,20 @@
+{
+  "name": "brazilnum",
+  "package": "brazilnum",
+  "version": "1.0.0",
+  "title": "مكتبة brazilnum — مكتبة brazilnum للغة APL للغة APL",
+  "description": "مكتبة brazilnum للغة APL. كلمات عربية للغة APL تلف حزمة brazilnum.",
+  "entry": "brazilnum_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "brazilnum"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "brazilnum"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-brazilnum"
+}
